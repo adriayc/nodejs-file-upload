@@ -9,8 +9,10 @@ const createProduct = async (req, res) => {
   res.status(StatusCodes.CREATED).json({ product });
 };
 
-const getAllProduct = (req, res) => {
-  res.send('list of product');
+const getAllProduct = async (req, res) => {
+  const products = await Product.find({});
+
+  res.status(StatusCodes.OK).json({ products });
 };
 
 module.exports = {
