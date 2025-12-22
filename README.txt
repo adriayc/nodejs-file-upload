@@ -62,5 +62,5 @@ FILE/IMAGE UPLOAD [Node.js, Express.js and MongoDB (Mongoose)]
                 > GET: {{URL}}/Products                             => Click 'Send'
             + Upload Image
                 > POST: {{URL}}/products/uploads                    => Click 'Send'
-                    > Body > Row > JSON
-                        { }
+                    > Body > form-data
+                        KEY: image          ›File   VALUE: Select files... 'file.jpeg|jpg|png'
