@@ -53,7 +53,11 @@ FILE/IMAGE UPLOAD [Node.js, Express.js and MongoDB (Mongoose)]
             + Create Product
                 > POST: {{URL}}/products                            => Click 'Send'
                     > Body > Row > JSON
-                        { }
+                        {
+                            "name": "product name",
+                            "price": 300
+                            "image": "image.img"
+                        }
             + Get All Products
                 > GET: {{URL}}/Products                             => Click 'Send'
             + Upload Image
