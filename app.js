@@ -6,6 +6,8 @@ const connectDB = require('./db/connect');
 // Custom middlewares
 const notFoundMiddleware = require('./middleware/not-found');
 const errorHandlerMiddleware = require('./middleware/error-handler');
+// Routers
+const productRouter = require('./routes/productRoutes');
 
 const app = express();
 
@@ -16,6 +18,8 @@ app.use(express.json());
 app.get('/', (req, res) => {
   res.send('<h1>File/Image Upload</h1>');
 });
+
+app.use('/api/v1/products', productRouter);
 
 // Custom middlewares
 app.use(notFoundMiddleware);
