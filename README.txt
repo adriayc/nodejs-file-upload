@@ -33,6 +33,8 @@ FILE/IMAGE UPLOAD [Node.js, Express.js and MongoDB (Mongoose)]
             $ npm i express-async-errors // support for express@4.16.2
         + Mongoose
             $ npm install mongoose
+        + Express-Fileupload
+            $ npm i express-fileupload
 
     - Uninstall dependencies
         + Uninstall a single dependency

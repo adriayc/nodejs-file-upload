@@ -1,6 +1,7 @@
 require('dotenv').config();
 require('express-async-errors');
 const express = require('express');
+const fileUpload = require('express-fileupload'); // File upload
 // Connect DB
 const connectDB = require('./db/connect');
 // Custom middlewares
@@ -12,7 +13,9 @@ const productRouter = require('./routes/productRoutes');
 const app = express();
 
 // Middlewares
+app.use(express.static('./public')); // Add front-end
 app.use(express.json());
+app.use(fileUpload()); // Call file upload
 
 // Routes
 app.get('/', (req, res) => {
