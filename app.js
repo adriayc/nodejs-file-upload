@@ -23,7 +23,8 @@ cloudinary.config({
 // Middlewares
 app.use(express.static('./public')); // Add front-end
 app.use(express.json());
-app.use(fileUpload()); // Call file upload
+// app.use(fileUpload()); // Call file upload
+app.use(fileUpload({ useTempFiles: true })); // Call file upload - cloudinary
 
 // Routes
 app.get('/', (req, res) => {

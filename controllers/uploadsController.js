@@ -1,9 +1,11 @@
 const path = require('path');
 const { StatusCodes } = require('http-status-codes');
+const cloudinary = require('cloudinary').v2;
 // Custom errors
 const CustomError = require('../errors');
 
-const uploadProductImage = async (req, res) => {
+// Upload files to the server
+const uploadProductImageLocal = async (req, res) => {
   // console.log(req.files);
   // Check if file exists
   if (!req.files) {
@@ -32,6 +34,21 @@ const uploadProductImage = async (req, res) => {
   res
     .status(StatusCodes.OK)
     .json({ image: { src: `/uploads/${productImage.name}` } });
+};
+
+// Upload files to cloudinary
+const uploadProductImage = async (req, res) => {
+  // console.log(req.files.image);
+  const result = await cloudinary.uploader.upload(
+    req.files.image.tempFilePath,
+    {
+      use_filename: true,
+      folder: 'file-upload',
+    }
+  );
+  // console.log(result);
+
+  res.status(StatusCodes.OK).json({ image: { src: result.secure_url } });
 };
 
 module.exports = {

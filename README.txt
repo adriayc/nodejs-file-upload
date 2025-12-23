@@ -70,4 +70,7 @@ FILE/IMAGE UPLOAD [Node.js, Express.js and MongoDB (Mongoose)]
                         KEY: image          ›File   VALUE: Select files... 'file.jpeg|jpg|png'
 
 * Cloudinary
-    - Show access keys
+    - Show access keys (Settings > API Keys)
+    - Show images (Assets > Folders)
+        + Create new folder (Create a folder)
+            > Enter the folder name... 'file-upload'
