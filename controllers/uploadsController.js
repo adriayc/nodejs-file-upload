@@ -1,4 +1,5 @@
 const path = require('path');
+const fs = require('fs');
 const { StatusCodes } = require('http-status-codes');
 const cloudinary = require('cloudinary').v2;
 // Custom errors
@@ -47,6 +48,9 @@ const uploadProductImage = async (req, res) => {
     }
   );
   // console.log(result);
+
+  // Remove temp files
+  fs.unlinkSync(req.files.image.tempFilePath);
 
   res.status(StatusCodes.OK).json({ image: { src: result.secure_url } });
 };
