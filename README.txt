@@ -35,6 +35,8 @@ FILE/IMAGE UPLOAD [Node.js, Express.js and MongoDB (Mongoose)]
             $ npm install mongoose
         + Express-Fileupload
             $ npm i express-fileupload
+        + Cloudinary
+            $ npm i cloudinary
 
     - Uninstall dependencies
         + Uninstall a single dependency
@@ -66,3 +68,6 @@ FILE/IMAGE UPLOAD [Node.js, Express.js and MongoDB (Mongoose)]
                 > POST: {{URL}}/products/uploads                    => Click 'Send'
                     > Body > form-data
                         KEY: image          ›File   VALUE: Select files... 'file.jpeg|jpg|png'
+
+* Cloudinary
+    - Show access keys
