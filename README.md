@@ -30,3 +30,7 @@ MongoDB Atlas is cloud-based database service created by MongoDB Inc.
 
 Mongoose is an Object Data Modeling (ODM) library for MongoDB and Node.js.
 It helps developers interact with MongoDB databases using JavaScript objects, instead of writing complex database commands manually.
+
+## Cloudinary
+
+Cloudinary is a cloud-based media management platform used to upload, store, optimize, transform, and deliver images and videos efficiently across web and mobile applications.
